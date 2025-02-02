@@ -15,7 +15,7 @@
 * 【06/12/24】英日德三语考试难度的简单横向比较
 * 【08/12/24】EU/EEA/CH 归化入籍所需时长一览
 * 【20/12/24】【婚绿 TV】中男欧女配偶 / 伴侣签占所有签证类型的比例，按国籍
-* 【13/01/25】学工签比 —— 平均每个岗位的毕业生竞争人数
+* 【13/01/25】[学工签比 —— 平均每个岗位的毕业生竞争人数](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E5%AD%A6%E5%B7%A5%E7%AD%BE%E6%AF%94-%E2%80%94%E2%80%94-%E5%B9%B3%E5%9D%87%E6%AF%8F%E4%B8%AA%E5%B2%97%E4%BD%8D%E7%9A%84%E6%AF%95%E4%B8%9A%E7%94%9F%E7%AB%9E%E4%BA%89%E4%BA%BA%E6%95%B0)
 * 【18/01/25】[红迪对账后欧洲人天塌了](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E7%BA%A2%E8%BF%AA%E5%AF%B9%E8%B4%A6%E5%90%8E%E6%AC%A7%E6%B4%B2%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86)
 
 ## 申请相关
