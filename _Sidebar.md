@@ -1,6 +1,6 @@
-# 欧陆润学全典
-
 > Reddit 主页：[u/No-Lab4175](https://www.reddit.com/user/No-Lab4175/)
+
+# 欧陆润学全典
 
 ## 数据相关
 * 【01/04/24】[钻研了欧盟统计局的数据库，制作了可以终结一半欧洲润学问题的一系列图](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E9%92%BB%E7%A0%94%E4%BA%86%E6%AC%A7%E7%9B%9F%E7%BB%9F%E8%AE%A1%E5%B1%80%E7%9A%84%E6%95%B0%E6%8D%AE%E5%BA%93%EF%BC%8C%E5%88%B6%E4%BD%9C%E4%BA%86%E5%8F%AF%E4%BB%A5%E7%BB%88%E7%BB%93%E4%B8%80%E5%8D%8A%E6%AC%A7%E6%B4%B2%E6%B6%A6%E5%AD%A6%E9%97%AE%E9%A2%98%E7%9A%84%E4%B8%80%E7%B3%BB%E5%88%97%E5%9B%BE)
