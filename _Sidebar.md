@@ -11,7 +11,7 @@
 * 【19/04/24】学术圈都在往哪润？来自 1847 万名学者 1145 万次的用脚投票
 * 【25/04/24】终极赛博斗兽棋之终结一切院校排名的院校排名
 * 【27/04/24】盘点老中老印最好留的硕士项目（附国家与地区层级数据）
-* 【25/08/24】意大利本硕各专业就业概况
+* 【25/08/24】[意大利本硕各专业就业概况](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E6%84%8F%E5%A4%A7%E5%88%A9%E6%9C%AC%E7%A1%95%E5%90%84%E4%B8%93%E4%B8%9A%E5%B0%B1%E4%B8%9A%E6%A6%82%E5%86%B5)
 * 【06/12/24】[英日德三语考试难度的简单横向比较](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E8%8B%B1%E6%97%A5%E5%BE%B7%E4%B8%89%E8%AF%AD%E8%80%83%E8%AF%95%E9%9A%BE%E5%BA%A6%E7%9A%84%E7%AE%80%E5%8D%95%E6%A8%AA%E5%90%91%E6%AF%94%E8%BE%83)
 * 【08/12/24】[EU/EEA/CH 归化入籍所需时长一览](https://github.com/clareClaymore2001/runtoEuropa/wiki/EU-EEA-CH-%E5%BD%92%E5%8C%96%E5%85%A5%E7%B1%8D%E6%89%80%E9%9C%80%E6%97%B6%E9%95%BF%E4%B8%80%E8%A7%88)
 * 【20/12/24】[【婚绿 TV】中男欧女配偶 / 伴侣签占所有签证类型的比例，按国籍](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E3%80%90%E5%A9%9A%E7%BB%BF-TV%E3%80%91%E4%B8%AD%E7%94%B7%E6%AC%A7%E5%A5%B3%E9%85%8D%E5%81%B6---%E4%BC%B4%E4%BE%A3%E7%AD%BE%E5%8D%A0%E6%89%80%E6%9C%89%E7%AD%BE%E8%AF%81%E7%B1%BB%E5%9E%8B%E7%9A%84%E6%AF%94%E4%BE%8B%EF%BC%8C%E6%8C%89%E5%9B%BD%E7%B1%8D)
