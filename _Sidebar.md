@@ -31,7 +31,7 @@
 1. 【31/01/25】[项目、成本和申请](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E9%AB%98%E4%B8%AD%E7%94%9F%E6%8C%82%E9%80%BC%E6%B6%A6%E6%AC%A7%EF%BC%9A%E6%8D%B7%E5%85%8B%E6%96%AF%E6%B4%9B%E4%BC%90%E5%85%8B%E7%AF%87%EF%BC%881-%E2%80%90-%E9%A1%B9%E7%9B%AE%E3%80%81%E6%88%90%E6%9C%AC%E5%92%8C%E7%94%B3%E8%AF%B7%EF%BC%89)
 
 ## 经验相关
-* 【13/10/24】意大利本科生每月开销分享
+* 【13/10/24】[意大利本科生每月开销分享](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E6%84%8F%E5%A4%A7%E5%88%A9%E6%9C%AC%E7%A7%91%E7%94%9F%E6%AF%8F%E6%9C%88%E5%BC%80%E9%94%80%E5%88%86%E4%BA%AB)
 * 【19/12/24】[【不含炫】黄热病约会软件使用周结](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E3%80%90%E4%B8%8D%E5%90%AB%E7%82%AB%E3%80%91%E9%BB%84%E7%83%AD%E7%97%85%E7%BA%A6%E4%BC%9A%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E5%91%A8%E7%BB%93)
 * 【14/01/25】[【不含炫】黄热病约会软件使用月结](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E3%80%90%E4%B8%8D%E5%90%AB%E7%82%AB%E3%80%91%E9%BB%84%E7%83%AD%E7%97%85%E7%BA%A6%E4%BC%9A%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E6%9C%88%E7%BB%93)
 
