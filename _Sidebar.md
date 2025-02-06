@@ -19,6 +19,7 @@
 * 【20/12/24】[【婚绿 TV】中男欧女配偶 / 伴侣签占所有签证类型的比例，按国籍](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E3%80%90%E5%A9%9A%E7%BB%BF-TV%E3%80%91%E4%B8%AD%E7%94%B7%E6%AC%A7%E5%A5%B3%E9%85%8D%E5%81%B6---%E4%BC%B4%E4%BE%A3%E7%AD%BE%E5%8D%A0%E6%89%80%E6%9C%89%E7%AD%BE%E8%AF%81%E7%B1%BB%E5%9E%8B%E7%9A%84%E6%AF%94%E4%BE%8B%EF%BC%8C%E6%8C%89%E5%9B%BD%E7%B1%8D)
 * 【13/01/25】[学工签比 —— 平均每个岗位的毕业生竞争人数](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E5%AD%A6%E5%B7%A5%E7%AD%BE%E6%AF%94-%E2%80%94%E2%80%94-%E5%B9%B3%E5%9D%87%E6%AF%8F%E4%B8%AA%E5%B2%97%E4%BD%8D%E7%9A%84%E6%AF%95%E4%B8%9A%E7%94%9F%E7%AB%9E%E4%BA%89%E4%BA%BA%E6%95%B0)
 * 【18/01/25】[红迪对账后欧洲人天塌了](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E7%BA%A2%E8%BF%AA%E5%AF%B9%E8%B4%A6%E5%90%8E%E6%AC%A7%E6%B4%B2%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86)
+* 【06/02/25】[斯洛伐克本硕博各专业就业概况](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E6%96%AF%E6%B4%9B%E4%BC%90%E5%85%8B%E6%9C%AC%E7%A1%95%E5%8D%9A%E5%90%84%E4%B8%93%E4%B8%9A%E5%B0%B1%E4%B8%9A%E6%A6%82%E5%86%B5)
 
 ## 申请相关
 ### 意大利篇
