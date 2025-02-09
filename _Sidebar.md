@@ -22,6 +22,7 @@
 * 【06/02/25】[斯洛伐克本硕博各专业就业概况](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E6%96%AF%E6%B4%9B%E4%BC%90%E5%85%8B%E6%9C%AC%E7%A1%95%E5%8D%9A%E5%90%84%E4%B8%93%E4%B8%9A%E5%B0%B1%E4%B8%9A%E6%A6%82%E5%86%B5)
 
 ## 申请相关
+* 【09/02/25】[小语种国家英授本科决策树](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E5%B0%8F%E8%AF%AD%E7%A7%8D%E5%9B%BD%E5%AE%B6%E8%8B%B1%E6%8E%88%E6%9C%AC%E7%A7%91%E5%86%B3%E7%AD%96%E6%A0%91)
 ### 意大利篇
 1. 【19/06/24】[背景、项目和申请](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E9%AB%98%E4%B8%AD%E7%94%9F%E6%8C%82%E9%80%BC%E6%B6%A6%E6%AC%A7%EF%BC%9A%E6%84%8F%E5%A4%A7%E5%88%A9%E7%AF%87%EF%BC%881-%E2%80%90-%E8%83%8C%E6%99%AF%E3%80%81%E9%A1%B9%E7%9B%AE%E5%92%8C%E7%94%B3%E8%AF%B7%EF%BC%89)
 2. 【20/06/24】[申请准备 | 信息检索（附意大利特别小节）和申请策略](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E9%AB%98%E4%B8%AD%E7%94%9F%E6%8C%82%E9%80%BC%E6%B6%A6%E6%AC%A7%EF%BC%9A%E6%84%8F%E5%A4%A7%E5%88%A9%E7%AF%87%EF%BC%882-%E2%80%90-%E7%94%B3%E8%AF%B7%E5%87%86%E5%A4%87-%7C-%E4%BF%A1%E6%81%AF%E6%A3%80%E7%B4%A2%EF%BC%88%E9%99%84%E6%84%8F%E5%A4%A7%E5%88%A9%E7%89%B9%E5%88%AB%E5%B0%8F%E8%8A%82%EF%BC%89%E5%92%8C%E7%94%B3%E8%AF%B7%E7%AD%96%E7%95%A5%EF%BC%89)
