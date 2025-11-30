@@ -30,8 +30,14 @@
 
 说实话我也不知道他为什么会在我警告 GitHub 有敏感词风险后依然选择推流到 GitHub 来，搞得我有点绷不住了。虽然说 Marcsims 的基本盘应该不会太爆，但是我还是有点害怕。
 
-我直白地说：我是主动选择和墙内完全隔离的，我并不想参与各种政治话题上的纷争，我早已失去了这方面的兴趣，而只是一个专注于润学的普通人而已，请喜欢魂斗罗的各种大佛们绕道。
+我直白地说：**我是主动选择和墙内完全隔离的，我并不想参与各种政治话题上的纷争，我早已失去了这方面的兴趣，而只是一个专注于润学的普通人而已，请喜欢魂斗罗的各种大佛们绕道。**
 
 ### 我是谁？
 
-我是 clareLab（[clarelab.moe](https://clarelab.moe)），主要活动平台是 Reddit，是 [r/runEuropaAlliance](https://www.reddit.com/r/runEuropaAlliance) 和 [r/runtoJapan2](https://www.reddit.com/r/runtoJapan2) 的管理员，然后本组织（[open-run-org](https://github.com/open-run-org)）也是我一手操办的，总之很厉害就是了。
+我是 clareLab（[clarelab.moe](https://clarelab.moe)），主要活动平台是 Reddit（[u/No-Lab4175](https://www.reddit.com/user/No-Lab4175)），是 [r/runEuropaAlliance](https://www.reddit.com/r/runEuropaAlliance) 和 [r/runtoJapan2](https://www.reddit.com/r/runtoJapan2) 的管理员，然后本组织（[open-run-org](https://github.com/open-run-org)）也是我一手操办的，总之很厉害就是了。
+
+相信各位都在 [Marcsims 的动态](https://www.bilibili.com/opus/916194684101984295) 中看过一幅图：
+
+<img width="1416" height="1448" alt="image" src="https://github.com/user-attachments/assets/029b9235-0d25-4186-8588-6539cc8861e0" />
+
+这个就是我在两年前做的，[原帖见此](https://www.reddit.com/r/iwanttorun/comments/1bta57k/%E9%92%BB%E7%A0%94%E4%BA%86%E6%AC%A7%E7%9B%9F%E7%BB%9F%E8%AE%A1%E5%B1%80%E7%9A%84%E6%95%B0%E6%8D%AE%E5%BA%93%E5%88%B6%E4%BD%9C%E4%BA%86%E5%8F%AF%E4%BB%A5%E7%BB%88%E7%BB%93%E4%B8%80%E5%8D%8A%E6%AC%A7%E6%B4%B2%E6%B6%A6%E5%AD%A6%E9%97%AE%E9%A2%98%E7%9A%84%E4%B8%80%E7%B3%BB%E5%88%97%E5%9B%BE)
