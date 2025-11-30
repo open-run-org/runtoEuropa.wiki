@@ -30,4 +30,8 @@
 
 说实话我也不知道他为什么会在我警告 GitHub 有敏感词风险后依然选择推流到 GitHub 来，搞得我有点绷不住了。虽然说 Marcsims 的基本盘应该不会太爆，但是我还是有点害怕。
 
-我直白地说：我是主动选择和墙内完全隔离的，我并不想参与各种政治话题上的纷争，我早已失去了这方面的兴趣，而只是一个专注于润学的普通人而已，请喜欢魂斗罗的各种大佛们绕道
+我直白地说：我是主动选择和墙内完全隔离的，我并不想参与各种政治话题上的纷争，我早已失去了这方面的兴趣，而只是一个专注于润学的普通人而已，请喜欢魂斗罗的各种大佛们绕道。
+
+### 我是谁？
+
+我是 clareLab（[clarelab.moe](https://clarelab.moe)），主要活动平台是 Reddit，是 [r/runEuropaAlliance](https://www.reddit.com/r/runEuropaAlliance) 和 [r/runtoJapan2](https://www.reddit.com/r/runtoJapan2) 的管理员，然后本组织（[open-run-org](https://github.com/open-run-org)）也是我一手操办的，总之很厉害就是了。
