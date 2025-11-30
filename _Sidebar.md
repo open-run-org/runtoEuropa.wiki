@@ -36,4 +36,4 @@
 
 ## 经验相关
 * 【13/10/24】[意大利本科生每月开销分享](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E6%84%8F%E5%A4%A7%E5%88%A9%E6%9C%AC%E7%A7%91%E7%94%9F%E6%AF%8F%E6%9C%88%E5%BC%80%E9%94%80%E5%88%86%E4%BA%AB)
-* 
+* 【11/06/25】[雅思裸考 7.5，分享一下英语学习经验](https://github.com/open-run-org/runtoEuropa/wiki/%E9%9B%85%E6%80%9D%E8%A3%B8%E8%80%83-7.5%EF%BC%8C%E5%88%86%E4%BA%AB%E4%B8%80%E4%B8%8B%E8%8B%B1%E8%AF%AD%E5%AD%A6%E4%B9%A0%E7%BB%8F%E9%AA%8C)
