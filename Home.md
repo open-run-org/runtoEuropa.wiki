@@ -40,4 +40,13 @@
 
 ![alt](https://github.com/user-attachments/assets/029b9235-0d25-4186-8588-6539cc8861e0)
 
-这个就是我在两年前做的，[原帖见此](https://www.reddit.com/r/iwanttorun/comments/1bta57k/%E9%92%BB%E7%A0%94%E4%BA%86%E6%AC%A7%E7%9B%9F%E7%BB%9F%E8%AE%A1%E5%B1%80%E7%9A%84%E6%95%B0%E6%8D%AE%E5%BA%93%E5%88%B6%E4%BD%9C%E4%BA%86%E5%8F%AF%E4%BB%A5%E7%BB%88%E7%BB%93%E4%B8%80%E5%8D%8A%E6%AC%A7%E6%B4%B2%E6%B6%A6%E5%AD%A6%E9%97%AE%E9%A2%98%E7%9A%84%E4%B8%80%E7%B3%BB%E5%88%97%E5%9B%BE)
+这个就是我在两年前做的，[原帖见此](https://www.reddit.com/r/iwanttorun/comments/1bta57k/%E9%92%BB%E7%A0%94%E4%BA%86%E6%AC%A7%E7%9B%9F%E7%BB%9F%E8%AE%A1%E5%B1%80%E7%9A%84%E6%95%B0%E6%8D%AE%E5%BA%93%E5%88%B6%E4%BD%9C%E4%BA%86%E5%8F%AF%E4%BB%A5%E7%BB%88%E7%BB%93%E4%B8%80%E5%8D%8A%E6%AC%A7%E6%B4%B2%E6%B6%A6%E5%AD%A6%E9%97%AE%E9%A2%98%E7%9A%84%E4%B8%80%E7%B3%BB%E5%88%97%E5%9B%BE)。
+
+在本 Wiki 中，各位还能看到我以往其它的一些贴文或者数据，但是因为加了一些不可描述的东西，所以才不像上图一样在墙内广为流传。
+
+如果你想要一个导航的话，我往期的内容中比较高质量的有：
+
+- [小语种国家英授本科决策树](https://www.reddit.com/r/runEuropaAlliance/comments/1il5pzk/%E5%B0%8F%E8%AF%AD%E7%A7%8D%E5%9B%BD%E5%AE%B6%E8%8B%B1%E6%8E%88%E6%9C%AC%E7%A7%91%E5%86%B3%E7%AD%96%E6%A0%91)
+- [终极赛博斗兽棋之终结一切院校排名的院校排名](https://www.reddit.com/r/iwanttorun/comments/1ccknp6/%E7%BB%88%E6%9E%81%E8%B5%9B%E5%8D%9A%E6%96%97%E5%85%BD%E6%A3%8B%E4%B9%8B%E7%BB%88%E7%BB%93%E4%B8%80%E5%88%87%E9%99%A2%E6%A0%A1%E6%8E%92%E5%90%8D%E7%9A%84%E9%99%A2%E6%A0%A1%E6%8E%92%E5%90%8D)
+- [高中生挂逼润欧：意大利篇](https://www.reddit.com/r/runEuropaAlliance/comments/1i9q28w/%E9%AB%98%E4%B8%AD%E7%94%9F%E6%8C%82%E9%80%BC%E6%B6%A6%E6%AC%A7%E6%84%8F%E5%A4%A7%E5%88%A9%E7%AF%877_tolc_%E7%9B%B8%E5%85%B3)
+- [【最全】日本各层次各大学外国留学生留日就职率](https://archive.open-run.org/r_runtoJapan/240826203938-1f1ynlk)
