@@ -20,6 +20,7 @@
 * 【13/01/25】[学工签比 —— 平均每个岗位的毕业生竞争人数](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E5%AD%A6%E5%B7%A5%E7%AD%BE%E6%AF%94-%E2%80%94%E2%80%94-%E5%B9%B3%E5%9D%87%E6%AF%8F%E4%B8%AA%E5%B2%97%E4%BD%8D%E7%9A%84%E6%AF%95%E4%B8%9A%E7%94%9F%E7%AB%9E%E4%BA%89%E4%BA%BA%E6%95%B0)
 * 【18/01/25】[红迪对账后欧洲人天塌了](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E7%BA%A2%E8%BF%AA%E5%AF%B9%E8%B4%A6%E5%90%8E%E6%AC%A7%E6%B4%B2%E4%BA%BA%E5%A4%A9%E5%A1%8C%E4%BA%86)
 * 【06/02/25】[斯洛伐克本硕博各专业就业概况](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E6%96%AF%E6%B4%9B%E4%BC%90%E5%85%8B%E6%9C%AC%E7%A1%95%E5%8D%9A%E5%90%84%E4%B8%93%E4%B8%9A%E5%B0%B1%E4%B8%9A%E6%A6%82%E5%86%B5)
+* 【16/02/25】[Sex Ratio of Marriage of Germans with Foreigners by Nationality](https://github.com/open-run-org/runtoEuropa/wiki/Sex-Ratio-of-Marriage-of-Germans-with-Foreigners-by-Nationality)
 
 ## 申请相关
 * 【09/02/25】[小语种国家英授本科决策树](https://github.com/clareClaymore2001/runtoEuropa/wiki/%E5%B0%8F%E8%AF%AD%E7%A7%8D%E5%9B%BD%E5%AE%B6%E8%8B%B1%E6%8E%88%E6%9C%AC%E7%A7%91%E5%86%B3%E7%AD%96%E6%A0%91)
