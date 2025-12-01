@@ -50,3 +50,9 @@
 - [终极赛博斗兽棋之终结一切院校排名的院校排名](https://www.reddit.com/r/iwanttorun/comments/1ccknp6/%E7%BB%88%E6%9E%81%E8%B5%9B%E5%8D%9A%E6%96%97%E5%85%BD%E6%A3%8B%E4%B9%8B%E7%BB%88%E7%BB%93%E4%B8%80%E5%88%87%E9%99%A2%E6%A0%A1%E6%8E%92%E5%90%8D%E7%9A%84%E9%99%A2%E6%A0%A1%E6%8E%92%E5%90%8D)
 - [高中生挂逼润欧：意大利篇](https://www.reddit.com/r/runEuropaAlliance/comments/1i9q28w/%E9%AB%98%E4%B8%AD%E7%94%9F%E6%8C%82%E9%80%BC%E6%B6%A6%E6%AC%A7%E6%84%8F%E5%A4%A7%E5%88%A9%E7%AF%877_tolc_%E7%9B%B8%E5%85%B3)
 - [【最全】日本各层次各大学外国留学生留日就职率](https://archive.open-run.org/r_runtoJapan/240826203938-1f1ynlk)
+
+以及我原本比较希望他推流的，我的 YouTube 频道，等于是秽土转生，没太多敏感内容：
+
+- [clareLab](https://www.youtube.com/@clareLa6)
+
+如果你能接受很多政治敏感内容的话，也欢迎加入 Reddit 上的润学社区（[r/runEuropaAlliance](https://www.reddit.com/r/runEuropaAlliance) / [r/runtoJapan2](https://www.reddit.com/r/runtoJapan2) / [r/iwanttorun](https://www.reddit.com/r/iwanttorun)）或者 [Discord 的润欧组](https://discord.com/invite/AEc3Xy8kgr)。
