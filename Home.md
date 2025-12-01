@@ -55,10 +55,32 @@
 
 - [clareLab](https://www.youtube.com/@clareLa6)
 
-如果你能接受很多政治敏感内容的话，也欢迎加入 Reddit 上的润学社区（[r/runEuropaAlliance](https://www.reddit.com/r/runEuropaAlliance) / [r/runtoJapan2](https://www.reddit.com/r/runtoJapan2) / [r/iwanttorun](https://www.reddit.com/r/iwanttorun)）或者 [Discord 的润欧组](https://discord.com/invite/AEc3Xy8kgr)。
-
 ### 我最近在做什么？
 
 我最近在做的有两个项目，一个是 [Reddit Archive](https://archive.open-run.org)（已完成），是对 Reddit 润学社区所有被删被封等等所有贴文和评论的档案馆。另一个是我最近在重置我的 [os-ranking 项目](https://github.com/open-run-org/os-ranking)（锐意制作中），理论上来说这是最好的大学排名方法，因为这是基于大学间的流动性做的。实际上，选择叫作 OS Ranking 的原意就是为了爆杀 QS Ranking 和 CS Ranking。
 
 然后就如我私信中提到的一样，最近开始在考虑拓展基本盘的事情，毕竟 Reddit 用户覆盖面有限，而我因为有一定爆点也不太可能直球回墙，所以准备转 [YouTube](https://www.youtube.com/@clareLa6) 和 [Twitter](https://x.com/c1areLab) 发展，尽我所能促进润学社区的繁荣。
+
+### 我的专长与极限
+
+我说到底也就是一名在意大利的 CS 本科生罢了，不可能对各层次各国家都有深入的了解。
+
+底线有如下：
+
+1. 通用的情报、信息和工具都是开源免费的，不会藏着掖着，给巨婴的定制化服务，比如帮注册账号帮申请这种，才是收费的
+2. 不在不懂的领域乱指明方向，或者说至少会严正表明是自己不懂的领域，尽可能避免谈及
+3. 不可能自我阉割，墙内过不了审大不了就不在墙内运营了，也不可能搞微信支付宝，底线是 PayPal 或者 ko-fi 这种
+
+然后尽可能经营好社区，将广度和时间尺度上的需求托付于众。
+
+### 我的推荐
+
+如果你想全面了解有关我的创作内容的体系，我非常推荐先从以下这个视频开始看起：
+
+- [高考 0 分怎么润？](https://www.youtube.com/watch?v=C-iKN_Ys_MM)
+
+这基本是我对润学体系的理解的浓缩，同时视频形式也不至于文字那么无聊。
+
+然后可以优先根据我前文列出的导航进行阅读。
+
+再然后的话如果你能接受一定政治敏感度，就可以加入 Reddit 上的润学社区（[r/runEuropaAlliance](https://www.reddit.com/r/runEuropaAlliance) / [r/runtoJapan2](https://www.reddit.com/r/runtoJapan2) / [r/iwanttorun](https://www.reddit.com/r/iwanttorun)）或者 [Discord 的润欧组](https://discord.com/invite/AEc3Xy8kgr)。
