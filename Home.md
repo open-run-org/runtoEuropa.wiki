@@ -34,7 +34,7 @@
 
 ### 我是谁？
 
-我是 clareLab（[clarelab.moe](https://clarelab.moe)），主要活动平台是 Reddit（[u/No-Lab4175](https://www.reddit.com/user/No-Lab4175)），是 [r/runEuropaAlliance](https://www.reddit.com/r/runEuropaAlliance) 和 [r/runtoJapan2](https://www.reddit.com/r/runtoJapan2) 的管理员，然后本组织（[open-run-org](https://github.com/open-run-org)）也是我一手操办的，总之很厉害就是了。
+我是 [clareLab](https://clarelab.moe)，主要活动平台是 [Reddit](https://www.reddit.com/user/No-Lab4175)，是 [r/runEuropaAlliance](https://www.reddit.com/r/runEuropaAlliance) 和 [r/runtoJapan2](https://www.reddit.com/r/runtoJapan2) 的管理员，然后本组织（[open-run-org](https://github.com/open-run-org)）也是我一手操办的，总之很厉害就是了。
 
 相信各位都在 [Marcsims 的动态](https://www.bilibili.com/opus/916194684101984295) 中看过一幅图：
 
