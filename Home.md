@@ -59,6 +59,6 @@
 
 ### 我最近在做什么？
 
-我最近在做的有两个项目，一个是 [Reddit Archive](https://archive.open-run.org)，是对 Reddit 润学社区所有被删被封等等所有贴文和评论的档案馆。另一个是我最近在重置我的 [os-ranking 项目](https://github.com/open-run-org/os-ranking)，理论上来说这是最好的大学排名方法，因为这是基于大学间的流动性做的。
+我最近在做的有两个项目，一个是 [Reddit Archive](https://archive.open-run.org)（已完成），是对 Reddit 润学社区所有被删被封等等所有贴文和评论的档案馆。另一个是我最近在重置我的 [os-ranking 项目](https://github.com/open-run-org/os-ranking)（锐意制作中），理论上来说这是最好的大学排名方法，因为这是基于大学间的流动性做的。
 
 然后就如我私信中提到的一样，最近开始在考虑拓展基本盘的事情，毕竟 Reddit 用户覆盖面有限，而我因为有一定爆点也不太可能直球回墙，所以准备转 [YouTube](https://www.youtube.com/@clareLa6) 和 [Twitter](https://x.com/c1areLab) 发展，尽我所能促进润学社区的繁荣。
