@@ -56,3 +56,9 @@
 - [clareLab](https://www.youtube.com/@clareLa6)
 
 如果你能接受很多政治敏感内容的话，也欢迎加入 Reddit 上的润学社区（[r/runEuropaAlliance](https://www.reddit.com/r/runEuropaAlliance) / [r/runtoJapan2](https://www.reddit.com/r/runtoJapan2) / [r/iwanttorun](https://www.reddit.com/r/iwanttorun)）或者 [Discord 的润欧组](https://discord.com/invite/AEc3Xy8kgr)。
+
+### 我最近在做什么？
+
+我最近在做的有两个项目，一个是 [Reddit Archive](https://archive.open-run.org)，是对 Reddit 润学社区所有被删被封等等所有贴文和评论的档案馆。
+
+另一个是我最近在重置我的 [os-ranking 项目](https://github.com/open-run-org/os-ranking)，理论上来说这是最好的大学排名方法，因为这是基于大学间的流动性做的。
